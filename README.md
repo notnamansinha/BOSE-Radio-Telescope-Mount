@@ -3,8 +3,8 @@
 A welded steel alt-azimuth mount that lets **one person** point a 7.5 kg horn antenna anywhere in the sky and let go. It stands on five legs, needs no brake or gears, and comes apart into three pieces. Apart from the horn, ours cost under ₹5,000 (about US$55), mostly because we used scrap steel.
 
 <p align="center">
-<a href="guide/5-results.md"><img src="images/00-cover.jpg" alt="The finished mount with its horn, standing on five legs" width="62%"></a>
-<a href="guide/4-point-it.md"><img src="images/00-2.gif" alt="One person turning the horn in elevation by one handle" width="35%"></a>
+<a href="guide/5-results.md"><img src="images/00-cover.jpg" alt="The finished mount with its horn, standing on five legs" width="64.7%"></a>
+<a href="guide/4-point-it.md"><img src="images/turning-the-horn.gif" alt="One person turning the horn in elevation by one handle" width="32.3%"></a>
 </p>
 
 **Status:** the mount is built and works. The receiver comes next, so this horn hasn't observed the hydrogen line yet.
