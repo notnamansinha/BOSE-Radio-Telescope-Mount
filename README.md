@@ -22,25 +22,19 @@ A welded steel alt-azimuth mount that lets **one person** point a 7.5 kg horn an
 
 ## The workflow
 
-```mermaid
-flowchart LR
-    A["1. Understand<br/>why it is built this way"] --> B["2. Get ready<br/>parts, steel, drawings"]
-    B --> C["3. Build<br/>cut, weld, machine, assemble"]
-    C --> D["4. Point it<br/>sky position to angles"]
-    D --> E["5. Results<br/>what worked, what's next"]
-```
+Five short stages, one page each. Every page links to the next.
 
-| Stage | What you do | Time | You're done when |
-|---|---|---|---|
-| **[1. Understand](guide/1-understand.md)** | Read the result at the top of each step. Skip the rest if you only want to build. | – | you know why it has five legs and no brake |
-| **[2. Get ready](guide/2-get-ready.md)** | Collect the steel and bought parts, and print the [drawings](drawings/BOSE-mount-fabrication-drawings.pdf). | – | everything in the [parts index](parts/README.md) is on your bench |
-| **[3. Build](guide/3-build.md)** | Follow the build order below. | about 12 h welding, 6 h machining | the horn stays where you leave it |
-| **[4. Point it](guide/4-point-it.md)** | Turn a sky position into altitude and azimuth, and set them by hand. | minutes | the horn is on target |
-| **[5. Results](guide/5-results.md)** | See how ours turned out, with references and credits. | – | – |
+| Stage | What you do | You're done when |
+|---|---|---|
+| **[1. Understand](guide/1-understand.md)** | Read the result at the top of each step. Skip the rest if you only want to build. | you know why it has five legs and no brake |
+| **[2. Get ready](guide/2-get-ready.md)** | Collect the steel and bought parts, and print the [drawings](drawings/BOSE-mount-fabrication-drawings.pdf). | everything in the [parts index](parts/README.md) is on your bench |
+| **[3. Build](guide/3-build.md)** | Follow the build order below. Ours took about 12 hours of welding and 6 of machining. | the horn stays where you leave it |
+| **[4. Point it](guide/4-point-it.md)** | Turn a sky position into altitude and azimuth, and set them by hand. | the horn is on target |
+| **[5. Results](guide/5-results.md)** | See how ours turned out, with references and credits. | you've told us how yours went |
 
 ### Build order
 
-Tick each check before you move on.
+Each part has to fit the one before it, so do the check before you move on.
 
 | Order | Build | Drawings | Check before you move on |
 |---|---|---|---|

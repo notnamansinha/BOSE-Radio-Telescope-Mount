@@ -18,11 +18,11 @@ Turn a sky position into an altitude and an azimuth, then set them by hand.
 A sky map gives you declination δ and right ascension, the sky's latitude and longitude. The mount needs altitude (angle above the horizon) and azimuth (compass direction). From latitude φ, the conversion [[11]](5-results.md#ref-11) is
 
 ```math
-\sin(\text{alt}) = \sin\delta\,\sin\varphi + \cos\delta\,\cos\varphi\,\cos H \tag{11}
+\sin(\text{alt}) = \sin\delta\,\sin\varphi + \cos\delta\,\cos\varphi\,\cos H \qquad (11)
 ```
 
 ```math
-\text{Az} = \mathrm{atan2}\left(-\sin H\cos\delta,\ \sin\delta\cos\varphi - \cos\delta\,\sin\varphi\,\cos H\right) \tag{12}
+\text{Az} = \mathrm{atan2}\left(-\sin H\cos\delta,\ \sin\delta\cos\varphi - \cos\delta\,\sin\varphi\,\cos H\right) \qquad (12)
 ```
 
 where the hour angle H is local sidereal time minus right ascension, at 15° per hour. Planetarium apps show sidereal time.

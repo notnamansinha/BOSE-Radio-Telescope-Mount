@@ -40,7 +40,7 @@ Our horn is an aluminium pyramid, 658 mm long, with a 497 × 398 mm opening (the
 A horn doesn't look at one point in the sky. It sees a patch, and the width of that patch, the half-power beamwidth θₕₚ, sets how carefully you have to aim. The hydrogen line at ν = 1420.4 MHz has a wavelength λ = c/ν = 0.211 m. For an aperture a = 497 mm wide and b = 398 mm high, Kraus's approximations, as given by Wade [[6]](5-results.md#ref-6), are
 
 ```math
-\theta_{HP,H} \approx 67^\circ\,\frac{\lambda}{a} = 28.5^\circ, \qquad \theta_{HP,E} \approx 56^\circ\,\frac{\lambda}{b} = 29.7^\circ \tag{1}
+\theta_{HP,H} \approx 67^\circ\,\frac{\lambda}{a} = 28.5^\circ, \qquad \theta_{HP,E} \approx 56^\circ\,\frac{\lambda}{b} = 29.7^\circ \qquad (1)
 ```
 
 The H-plane runs across the horn's width and the E-plane across its height.
@@ -48,7 +48,7 @@ The H-plane runs across the horn's width and the E-plane across its height.
 If you miss by an angle θ, a bell-shaped (Gaussian) beam still receives the fraction
 
 ```math
-P_r(\theta) = \exp\!\left[-4\ln 2\,\left(\frac{\theta}{\theta_{HP}}\right)^2\right] \tag{2}
+P_r(\theta) = \exp\!\left[-4\ln 2\,\left(\frac{\theta}{\theta_{HP}}\right)^2\right] \qquad (2)
 ```
 
 The 4 ln 2 is there so that Pᵣ is exactly ½ at the edge of the beam, θ = θₕₚ/2. With the mean beamwidth of 29.1°, a 3° error costs 2.9 % of the signal and a 5° error 7.9 % (Fig. 1).
@@ -67,7 +67,7 @@ The 4 ln 2 is there so that Pᵣ is exactly ½ at the edge of the beam, θ = θ�
 A base tips about the line joining two neighbouring feet. Put n feet on a circle of radius R. Two neighbours are 2π/n apart, and the perpendicular from the centre to the line between them halves that angle, so the line lies at
 
 ```math
-d_{min} = R\cos\frac{\pi}{n} \tag{3}
+d_{min} = R\cos\frac{\pi}{n} \qquad (3)
 ```
 
 from the centre (Fig. 2a). The horn can face any way, so this shortest distance is the one that matters.
@@ -97,19 +97,19 @@ To size a mount for your own horn, open [the calculator](../math/BOSE-mount-sizi
 First, how high is the centre of mass? Fusion gives the mount alone a mass mₘ = 33.4 kg, centred zₘ = 0.3986 m above the floor. The horn, mₕ = 7.5 kg, balances on the axle at zₐ = 1.071 m. Together:
 
 ```math
-\bar z = \frac{m_m z_m + m_h z_a}{m_m + m_h} = \frac{33.4\times 0.3986 + 7.5\times 1.071}{40.9} = 0.522\ \text{m} \tag{4}
+\bar z = \frac{m_m z_m + m_h z_a}{m_m + m_h} = \frac{33.4\times 0.3986 + 7.5\times 1.071}{40.9} = 0.522\ \text{m} \qquad (4)
 ```
 
 It tips when that point passes over the nearest tipping line (Fig. 3), after leaning through
 
 ```math
-\theta_{tip} = \arctan\frac{d_{min}}{\bar z} = \arctan\frac{0.607}{0.522} = 49.3^\circ \tag{5}
+\theta_{tip} = \arctan\frac{d_{min}}{\bar z} = \arctan\frac{0.607}{0.522} = 49.3^\circ \qquad (5)
 ```
 
 A sideways push P at axle height does the same when P zₐ = M g dₘᵢₙ, where M = 40.9 kg:
 
 ```math
-P = \frac{M g\, d_{min}}{z_a} = \frac{40.9\times 9.81\times 0.607}{1.071} = 227\ \text{N} \tag{6}
+P = \frac{M g\, d_{min}}{z_a} = \frac{40.9\times 9.81\times 0.607}{1.071} = 227\ \text{N} \qquad (6)
 ```
 
 What about wind? Setting that push equal to the drag on the open horn, ½ ρ v² Cd S, where ρ = 1.2 kg/m³ is the density of air, v the wind speed, S = 0.1977 m² the area of the opening and Cd = 1.2 to 1.4 its drag coefficient [[12]](5-results.md#ref-12), gives a steady wind of 133 to 144 km/h. On a smooth floor it would slide first, at 119 to 128 km/h for a foot–floor friction coefficient of 0.45. Gusts, and wind on the frame, lower all of these.
@@ -131,7 +131,7 @@ We ran a static stress study in Fusion on the base, turntable and fork, with the
 We also checked it by hand. Each half of the fork beam is a cantilever sticking out from the bearing, with 106 N at its end (the 75 N plus the upright, cap plate and sleeve) on a 345 mm arm. The beam's own weight adds 1.9 N·m, and the tube's section modulus, its resistance to bending, is 5.91 cm³:
 
 ```math
-\sigma = \frac{106\ \text{N}\times 0.345\ \text{m} + 1.9\ \text{N·m}}{5.91\ \text{cm}^3} = 6.5\ \text{MPa} \tag{7}
+\sigma = \frac{106\ \text{N}\times 0.345\ \text{m} + 1.9\ \text{N·m}}{5.91\ \text{cm}^3} = 6.5\ \text{MPa} \qquad (7)
 ```
 
 Fusion's peak is 19 % higher, at the corner where the beam meets the bearing. The same sum for the axle, 14.5 N·m on the 1.57 cm³ left after turning the bush seats, gives 9.3 MPa and a safety factor of 22.
@@ -156,7 +156,7 @@ Our V5 design had two pillow-block ball bearings. They put about 3.5 kg at the t
 Say the balance point is a distance e off the axle. Gravity then tries to turn the horn with a torque of up to mₕ g e. Friction resists with a torque τ of at most the friction coefficient μ, times the load on the axle Wₐ, times the axle radius r. So the horn holds at every angle (Fig. 5) if
 
 ```math
-m_h\, g\, e \le \tau = \mu\, W_a\, r \tag{8}
+m_h\, g\, e \le \tau = \mu\, W_a\, r \qquad (8)
 ```
 
 With Wₐ = 125.7 N (the horn and both axle assemblies) and r = 16.5 mm:
@@ -183,7 +183,7 @@ How tight is that? We modelled the bushes by finite elements (Fig. 6; bose_mount
 Treat the horn as four flat panels of even thickness. Both pairs of sides slope out by the same 169.35 mm, so all four panels have the same slant height, and each one's area is proportional to the sum of its parallel sides. Averaging the four centroids by area gives the balance point's distance z from the narrow end (the throat), as a fraction of the horn's length L:
 
 ```math
-\frac{z}{L} = \frac{p_1 + 2p_2}{3\,(p_1 + p_2)} = 0.602 \tag{9}
+\frac{z}{L} = \frac{p_1 + 2p_2}{3\,(p_1 + p_2)} = 0.602 \qquad (9)
 ```
 
 where p₁ = 434.6 mm and p₂ = 1789.4 mm are the perimeters of the throat and the aperture. The corner seam is √(658² + 169.35² + 169.35²) = 700 mm long, so that is 421 mm along it. The bolt holes on each seam are numbered from the throat, and hole k sits at 25 + 54.17(k − 1) mm, which puts 421 mm between hole 8 (404 mm) and hole 9 (458 mm).
@@ -198,7 +198,7 @@ The formula only counts four bare panels. The real horn also has flanges down it
 The box weighs only 0.7 kg, but it hangs behind the throat, so it pulls the balance point back towards it. With the box, our Fusion model weighs 5.6 kg and balances at 48.5 %. The real horn weighs 7.5 kg, and we don't know where the extra 1.9 kg sits. If it is centred at a fraction fₓ, the finished horn balances at
 
 ```math
-f = \frac{5.6\times 0.485 + 1.9\,f_x}{7.5} \tag{10}
+f = \frac{5.6\times 0.485 + 1.9\,f_x}{7.5} \qquad (10)
 ```
 
 With fₓ between 0.50 (mid-seam) and 0.602 (thicker sheet), f comes to 48.9–51.5 %, or 342 to 360 mm along the seam.
