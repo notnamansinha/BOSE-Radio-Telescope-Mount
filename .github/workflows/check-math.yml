@@ -1,9 +1,9 @@
 name: Check the math
 on:
   push:
-    paths: ["math/**", ".github/workflows/check-math.yml"]
+    paths: ["05_design_notes_and_math/**", ".github/workflows/check-math.yml"]
   pull_request:
-    paths: ["math/**"]
+    paths: ["05_design_notes_and_math/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: pip install -r math/requirements.txt
-      - run: python math/run_all.py
+      - run: pip install -r 05_design_notes_and_math/requirements.txt
+      - run: python 05_design_notes_and_math/run_all.py

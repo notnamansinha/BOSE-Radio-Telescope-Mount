@@ -1,8 +1,8 @@
-[Home](../README.md)  |  [Parts index](../parts/README.md)
+[Home](../README.md)
 
-# Fabrication drawings
+# 03 Drawings
 
-**To print:** [BOSE-mount-fabrication-drawings.pdf](BOSE-mount-fabrication-drawings.pdf), 14 sheets, D00 to D13. Dimensions are in millimetres. Where a drawing and the CAD differ, follow the drawing.
+**To print:** [BOSE-mount-fabrication-drawings.pdf](BOSE-mount-fabrication-drawings.pdf), 14 sheets, D00 to D13, in millimetres. Where a drawing and the CAD differ, follow the drawing. Step numbers printed on the sheets follow our Instructable (its step 14 is [step 6 here](../README.md#step-6)).
 
 | Sheet | Part |
 |---|---|

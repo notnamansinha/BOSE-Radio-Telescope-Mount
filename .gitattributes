@@ -3,6 +3,7 @@
 *.stl binary
 *.f3d binary
 *.dwg binary
+*.mp4 binary
 *.pdf binary
 *.jpg binary
 *.gif binary

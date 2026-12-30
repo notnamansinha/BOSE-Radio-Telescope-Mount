@@ -1,14 +1,14 @@
-**1. Understand** → [2. Get ready](2-get-ready.md) → [3. Build](3-build.md) → [4. Point it](4-point-it.md) → [5. Results](5-results.md)  |  [Home](../README.md)
+[Home](../README.md)
 
-# 1. Understand the design
+# 05 Design notes and math
 
-The math behind every main decision. Each step starts with its result, so you can read only those lines and go straight to [Get ready](2-get-ready.md) if you just want to build. Numbers are calculated unless marked measured.
+**Optional.** You don't need anything here to build the mount. It is why we built it this way, and how to check our numbers. Numbers are calculated unless marked measured.
 
-**On this page:** [1. The Old Mount and What We Wanted](#step-1) · [2. How Accurately Does It Have to Point?](#step-2) · [3. Why Five Legs?](#step-3) · [4. How Far Can It Lean Before It Tips?](#step-4) · [5. Is the Frame Strong Enough?](#step-5) · [6. Holding the Horn Without a Brake](#step-6) · [7. Our Balance Prediction Was Wrong. Why?](#step-7)
+**On this page:** [The Old Mount and What We Wanted](#step-1) · [How Accurately Does It Have to Point?](#step-2) · [Why Five Legs?](#step-3) · [How Far Can It Lean Before It Tips?](#step-4) · [Is the Frame Strong Enough?](#step-5) · [Holding the Horn Without a Brake](#step-6) · [Our Balance Prediction Was Wrong. Why?](#step-7) · [The Scale Model We Threw Into the Sky](#step-9) · [Running the numbers](#running-the-numbers)
 
 <a id="step-1"></a>
 
-## Step 1: The Old Mount and What We Wanted
+## The Old Mount and What We Wanted
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s01-2.jpg"><img src="../images/s01-2.jpg" alt="The previous mount with its horn"></a><br><sub>The previous mount with its horn</sub></td><td width="50%" valign="top"><a href="../images/s01-1.jpg"><img src="../images/s01-1.jpg" alt="Star knobs clamping steel on steel"></a><br><sub>Star knobs clamping steel on steel</sub></td></tr>
@@ -16,7 +16,7 @@ The math behind every main decision. Each step starts with its result, so you ca
 
 The old mount was arc-welded from 50 × 50 mm tube on a square frame. Two screws locked the azimuth, and about eight star knobs clamped the elevation, where a solid rod turned inside a pipe. It moved in jerks, it wobbled, and it couldn't be taken apart.
 
-We wanted five things, checked in Table VIII ([step 19](5-results.md#step-19)):
+We wanted five things, checked in Table VIII ([step 11](../README.md#step-11)):
 
 1. One person can point it anywhere in the sky.
 2. It holds any elevation without a brake.
@@ -24,9 +24,15 @@ We wanted five things, checked in Table VIII ([step 19](5-results.md#step-19)):
 4. It comes apart for transport.
 5. It costs as little as possible, using scrap steel where we can.
 
+**Full time-lapses** (click to play)
+
+<table>
+<tr><td width="25%" valign="top"><a href="../04_timelapse_videos/the-old-mount.mp4"><img src="../04_timelapse_videos/posters/the-old-mount.jpg" alt="A walk round the old mount"></a><br><sub>▶ A walk round the old mount (55 s)</sub></td></tr>
+</table>
+
 <a id="step-2"></a>
 
-## Step 2: How Accurately Does It Have to Point?
+## How Accurately Does It Have to Point?
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s02-2.jpg"><img src="../images/s02-2.jpg" alt="The horn and waveguide box, front view"></a><br><sub>The horn and waveguide box, front view</sub></td><td width="50%" valign="top"><a href="../images/s02-1.jpg"><img src="../images/s02-1.jpg" alt="Fig. 1. Received power against pointing error"></a><br><sub>Fig. 1. Received power against pointing error</sub></td></tr>
@@ -37,7 +43,7 @@ We wanted five things, checked in Table VIII ([step 19](5-results.md#step-19)):
 
 Our horn is an aluminium pyramid, 658 mm long, with a 497 × 398 mm opening (the aperture). It weighs 7.5 kg, and its four panels bolt together along flanged corner seams.
 
-A horn doesn't look at one point in the sky. It sees a patch, and the width of that patch, the half-power beamwidth θₕₚ, sets how carefully you have to aim. The hydrogen line at ν = 1420.4 MHz has a wavelength λ = c/ν = 0.211 m. For an aperture a = 497 mm wide and b = 398 mm high, Kraus's approximations, as given by Wade [[6]](5-results.md#ref-6), are
+A horn doesn't look at one point in the sky. It sees a patch, and the width of that patch, the half-power beamwidth θₕₚ, sets how carefully you have to aim. The hydrogen line at ν = 1420.4 MHz has a wavelength λ = c/ν = 0.211 m. For an aperture a = 497 mm wide and b = 398 mm high, Kraus's approximations, as given by Wade [[6]](../README.md#ref-6), are
 
 ```math
 \theta_{HP,H} \approx 67^\circ\,\frac{\lambda}{a} = 28.5^\circ, \qquad \theta_{HP,E} \approx 56^\circ\,\frac{\lambda}{b} = 29.7^\circ \qquad (1)
@@ -53,9 +59,10 @@ P_r(\theta) = \exp\!\left[-4\ln 2\,\left(\frac{\theta}{\theta_{HP}}\right)^2\rig
 
 The 4 ln 2 is there so that Pᵣ is exactly ½ at the edge of the beam, θ = θₕₚ/2. With the mean beamwidth of 29.1°, a 3° error costs 2.9 % of the signal and a 5° error 7.9 % (Fig. 1).
 
+
 <a id="step-3"></a>
 
-## Step 3: Why Five Legs?
+## Why Five Legs?
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s03-3.jpg"><img src="../images/s03-3.jpg" alt="The support pentagon drawn on our base: every tipping edge is dₘᵢₙ = 0.81 R from the centre"></a><br><sub>The support pentagon drawn on our base: every tipping edge is dₘᵢₙ = 0.81 R from the centre</sub></td><td width="50%" valign="top"><a href="../images/s03-1.jpg"><img src="../images/s03-1.jpg" alt="Fig. 2. Stability of an n-leg base"></a><br><sub>Fig. 2. Stability of an n-leg base</sub></td></tr>
@@ -76,17 +83,18 @@ from the centre (Fig. 2a). The horn can face any way, so this shortest distance 
 
 So going from three legs to four gains 41 %, from four to five 14 %, and from five to six only 7 % (Fig. 2b, Table IV). A round base would reach the full R, and five legs already get you 81 % of the way. Four legs do use steel slightly better: four 858 mm legs would match our five with 0.3 m less tube. But that base would be 1.72 m across instead of 1.43 m. A fifth leg keeps the base small, and a sixth adds too little to be worth cutting.
 
-We designed the legs to be 750 mm long, 1.5 times the horn's aperture, so dₘᵢₙ = 0.809 × 0.75 = 0.607 m. The old mount stood on a 700 mm square frame with a cross in it [[1]](5-results.md#ref-1). That takes 3.75 m of tube, exactly what our five legs take, but its nearest tipping edge is only 0.350 m out.
+We designed the legs to be 750 mm long, 1.5 times the horn's aperture, so dₘᵢₙ = 0.809 × 0.75 = 0.607 m. The old mount stood on a 700 mm square frame with a cross in it [[1]](../README.md#ref-1). That takes 3.75 m of tube, exactly what our five legs take, but its nearest tipping edge is only 0.350 m out.
 
 Our own legs are still at their 850 mm rough-cut length, to be trimmed to 750 mm. Until then the telescope is steadier: dₘᵢₙ is 0.688 m and it can lean 53.7°.
 
-**Files:** [BOSE-mount-sizing-calculator.csv](../math/BOSE-mount-sizing-calculator.csv) · [BOSE-mount-calculations.pdf](../reports/BOSE-mount-calculations.pdf)
+**Files for this step:** [BOSE-mount-sizing-calculator.csv](../05_design_notes_and_math/BOSE-mount-sizing-calculator.csv) · [BOSE-mount-calculations.pdf](../06_reports/BOSE-mount-calculations.pdf)
 
-To size a mount for your own horn, open [the calculator](../math/BOSE-mount-sizing-calculator.csv) in Excel or Google Sheets and change the inputs; it applies Eqs. (1)–(6) and (8).
+To size a mount for your own horn, open [the calculator](BOSE-mount-sizing-calculator.csv) in Excel or Google Sheets and change the inputs; it applies Eqs. (1)–(6) and (8).
+
 
 <a id="step-4"></a>
 
-## Step 4: How Far Can It Lean Before It Tips?
+## How Far Can It Lean Before It Tips?
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s04-1.jpg"><img src="../images/s04-1.jpg" alt="Fig. 3. Side view through the weakest direction"></a><br><sub>Fig. 3. Side view through the weakest direction</sub></td><td width="50%"></td></tr>
@@ -112,13 +120,14 @@ A sideways push P at axle height does the same when P zₐ = M g dₘᵢₙ, whe
 P = \frac{M g\, d_{min}}{z_a} = \frac{40.9\times 9.81\times 0.607}{1.071} = 227\ \text{N} \qquad (6)
 ```
 
-What about wind? Setting that push equal to the drag on the open horn, ½ ρ v² Cd S, where ρ = 1.2 kg/m³ is the density of air, v the wind speed, S = 0.1977 m² the area of the opening and Cd = 1.2 to 1.4 its drag coefficient [[12]](5-results.md#ref-12), gives a steady wind of 133 to 144 km/h. On a smooth floor it would slide first, at 119 to 128 km/h for a foot–floor friction coefficient of 0.45. Gusts, and wind on the frame, lower all of these.
+What about wind? Setting that push equal to the drag on the open horn, ½ ρ v² Cd S, where ρ = 1.2 kg/m³ is the density of air, v the wind speed, S = 0.1977 m² the area of the opening and Cd = 1.2 to 1.4 its drag coefficient [[12]](../README.md#ref-12), gives a steady wind of 133 to 144 km/h. On a smooth floor it would slide first, at 119 to 128 km/h for a foot–floor friction coefficient of 0.45. Gusts, and wind on the frame, lower all of these.
 
 Five feet have one weakness. On an uneven floor the base can rock on three of them until another touches down, so set it on a flat floor or pack under a foot.
 
+
 <a id="step-5"></a>
 
-## Step 5: Is the Frame Strong Enough?
+## Is the Frame Strong Enough?
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s05-1.jpg"><img src="../images/s05-1.jpg" alt="Fig. 4. Fusion static stress study: (a) von Mises stress, (b) displacement. Deformed shape exaggerated for display."></a><br><sub>Fig. 4. Fusion static stress study: (a) von Mises stress, (b) displacement. Deformed shape exaggerated for display.</sub></td><td width="50%" valign="top"><a href="../images/s05-2.jpg"><img src="../images/s05-2.jpg" alt="Table V. Structural check"></a><br><sub>Table V. Structural check</sub></td></tr>
@@ -136,13 +145,14 @@ We also checked it by hand. Each half of the fork beam is a cantilever sticking 
 
 Fusion's peak is 19 % higher, at the corner where the beam meets the bearing. The same sum for the axle, 14.5 N·m on the 1.57 cm³ left after turning the bush seats, gives 9.3 MPa and a safety factor of 22.
 
-To repeat the study, run BoseMountSimModel in Fusion; the settings are in [cad/README.md](../cad/README.md).
+To repeat the study, run BoseMountSimModel in Fusion; the settings are in [the CAD folder](../02_cad/README.md).
 
-**Files:** [BoseMountSimModel.py](../cad/fusion_scripts/BoseMountSimModel/BoseMountSimModel.py)
+**Files for this step:** [BoseMountSimModel.py](../02_cad/fusion_scripts/BoseMountSimModel/BoseMountSimModel.py)
+
 
 <a id="step-6"></a>
 
-## Step 6: Holding the Horn Without a Brake
+## Holding the Horn Without a Brake
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s06-4.jpg"><img src="../images/s06-4.jpg" alt="The 33 mm rubber bushes for the elevation axle"></a><br><sub>The 33 mm rubber bushes for the elevation axle</sub></td><td width="50%" valign="top"><a href="../images/s06-1.jpg"><img src="../images/s06-1.jpg" alt="Fig. 5. Holding condition of the elevation axis"></a><br><sub>Fig. 5. Holding condition of the elevation axis</sub></td></tr>
@@ -161,16 +171,17 @@ m_h\, g\, e \le \tau = \mu\, W_a\, r \qquad (8)
 
 With Wₐ = 125.7 N (the horn and both axle assemblies) and r = 16.5 mm:
 
-- **Ball bearings**, μ ≈ 0.0015 [[7]](5-results.md#ref-7): τ = 0.0031 N·m, so the balance would have to be right within 0.04 mm.
-- **Rubber on steel**, μ = 0.76 [[8]](5-results.md#ref-8): τ = 1.58 N·m, so it can be off by 21 mm.
+- **Ball bearings**, μ ≈ 0.0015 [[7]](../README.md#ref-7): τ = 0.0031 N·m, so the balance would have to be right within 0.04 mm.
+- **Rubber on steel**, μ = 0.76 [[8]](../README.md#ref-8): τ = 1.58 N·m, so it can be off by 21 mm.
 
-That is 500 times better, but our finished horn can be up to 33 mm off ([step 7](#step-7)), so its weight alone isn't enough. The tight fit has to do the whole job: the bushes squeeze the axle and grip it even with no load. To be safe, the fit should hold a 50 mm error, which needs 73.6 N × 0.050 m = 3.68 N·m. Too tight is a problem too, because one person has to turn the horn. A 50 N push on the rim, 0.30 m from the axle, gives 15 N·m, so the [step 14](3-build.md#step-14) test keeps the grip under 11 N·m.
+That is 500 times better, but our finished horn can be up to 33 mm off ([Our Balance Prediction Was Wrong. Why?](#step-7)), so its weight alone isn't enough. The tight fit has to do the whole job: the bushes squeeze the axle and grip it even with no load. To be safe, the fit should hold a 50 mm error, which needs 73.6 N × 0.050 m = 3.68 N·m. Too tight is a problem too, because one person has to turn the horn. A 50 N push on the rim, 0.30 m from the axle, gives 15 N·m, so the [step 6](../README.md#step-6) test keeps the grip under 11 N·m.
 
-How tight is that? We modelled the bushes by finite elements (Fig. 6; bose_mount_simulations.py), for Shore 60–70 A rubber [[15]](5-results.md#ref-15). The axle has to be 19–87 μm larger than the bush bore if the rubber slides on the steel, but only 0.3–1.3 μm if it sticks. No bush is moulded that accurately. So don't machine the axle to a size: turn it down until it passes the test.
+How tight is that? We modelled the bushes by finite elements (Fig. 6; bose_mount_simulations.py), for Shore 60–70 A rubber [[15]](../README.md#ref-15). The axle has to be 19–87 μm larger than the bush bore if the rubber slides on the steel, but only 0.3–1.3 μm if it sticks. No bush is moulded that accurately. So don't machine the axle to a size: turn it down until it passes the test.
+
 
 <a id="step-7"></a>
 
-## Step 7: Our Balance Prediction Was Wrong. Why?
+## Our Balance Prediction Was Wrong. Why?
 
 <table>
 <tr><td width="50%" valign="top"><a href="../images/s07-1.jpg"><img src="../images/s07-1.jpg" alt="Fig. 7. Horn balance point along the flange seam"></a><br><sub>Fig. 7. Horn balance point along the flange seam</sub></td><td width="50%" valign="top"><a href="../images/s07-2.jpg"><img src="../images/s07-2.jpg" alt="Table VI. Balance point: models and measurement"></a><br><sub>Table VI. Balance point: models and measurement</sub></td></tr>
@@ -204,11 +215,52 @@ f = \frac{5.6\times 0.485 + 1.9\,f_x}{7.5} \qquad (10)
 With fₓ between 0.50 (mid-seam) and 0.602 (thicker sheet), f comes to 48.9–51.5 %, or 342 to 360 mm along the seam.
 
 ### Where the axle went
-A bracket can only sit midway between two holes. Holes 7 and 8 put the axle at 377 mm. Measured along the horn's axis, that is at most 25 mm from the balance point the plumb line gave. By calculation, it is 16 to 33 mm from the finished horn's. Between holes 8 and 9 it would have been 67 to 84 mm off, past the 50 mm the bushes are meant to hold ([step 6](#step-6)). If you build one, hang the horn with everything fitted, box included.
+A bracket can only sit midway between two holes. Holes 7 and 8 put the axle at 377 mm. Measured along the horn's axis, that is at most 25 mm from the balance point the plumb line gave. By calculation, it is 16 to 33 mm from the finished horn's. Between holes 8 and 9 it would have been 67 to 84 mm off, past the 50 mm the bushes are meant to hold ([Holding the Horn Without a Brake](#step-6)). If you build one, hang the horn with everything fitted, box included.
 
-**Files:** [R01_Horn_reference.step](../parts/step/R01_Horn_reference.step)
+**Files for this step:** [R01_Horn_reference.step](../02_cad/parts_step/R01_Horn_reference.step)
 
 
----
+<a id="step-9"></a>
 
-**Next: [2. Get ready](2-get-ready.md)**
+## The Scale Model We Threw Into the Sky
+
+<table>
+<tr><td width="50%" valign="top"><a href="../images/s09-3.jpg"><img src="../images/s09-3.jpg" alt="After about 5 minutes of landings, the hub joint cracked open"></a><br><sub>After about 5 minutes of landings, the hub joint cracked open</sub></td><td width="50%" valign="top"><a href="../images/s09-1.jpg"><img src="../images/s09-1.jpg" alt="The arc-welded scale model on the field where we tested it"></a><br><sub>The arc-welded scale model on the field where we tested it</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="../images/s09-2.jpg"><img src="../images/s09-2.jpg" alt="The scale-model strips, cut and laid out before welding"></a><br><sub>The scale-model strips, cut and laid out before welding</sub></td><td width="50%"></td></tr>
+</table>
+
+Before cutting the real legs we arc-welded a small five-leg star from scrap strip. To test it we basically just threw it into the sky, again and again. It was reckless of us, so don't copy it. After about 5 minutes a joint at the hub, where all five pieces crowd together, cracked open.
+
+That was when we decided to TIG weld the real base, because we wanted it to be very strong. None of us were professionals. Param was the only one who knew TIG, and we learned from him.
+
+**Full time-lapses** (click to play)
+
+<table>
+<tr><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-grinding-1.mp4"><img src="../04_timelapse_videos/posters/scale-model-grinding-1.jpg" alt="Grinding the scale model, 1"></a><br><sub>▶ Grinding the scale model, 1 (19 s)</sub></td><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-grinding-2.mp4"><img src="../04_timelapse_videos/posters/scale-model-grinding-2.jpg" alt="Grinding the scale model, 2"></a><br><sub>▶ Grinding the scale model, 2 (27 s)</sub></td><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-throwing-1.mp4"><img src="../04_timelapse_videos/posters/scale-model-throwing-1.jpg" alt="Throwing the scale model, 1 (don't copy this)"></a><br><sub>▶ Throwing the scale model, 1 (don't copy this) (7 s)</sub></td><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-throwing-2.mp4"><img src="../04_timelapse_videos/posters/scale-model-throwing-2.jpg" alt="Throwing the scale model, 2 (don't copy this)"></a><br><sub>▶ Throwing the scale model, 2 (don't copy this) (9 s)</sub></td></tr>
+</table>
+
+<a id="running-the-numbers"></a>
+
+## Running the numbers
+
+To size a mount for your own antenna without any code, open [BOSE-mount-sizing-calculator.csv](BOSE-mount-sizing-calculator.csv) in Excel or Google Sheets and change column B.
+
+To rerun everything, with Python 3.10 or newer:
+
+```
+cd 05_design_notes_and_math
+pip install -r requirements.txt
+python run_all.py
+```
+
+It takes about a minute, recomputes every result and compares it with [expected_numbers.json](expected_numbers.json).
+
+| File | What it does |
+|---|---|
+| [run_all.py](run_all.py) | runs everything and checks the results |
+| [bose_mount_math.py](bose_mount_math.py) | the main results, figures and tables |
+| [bose_mount_simulations.py](bose_mount_simulations.py) | the rubber-bush model and the simulated pointings |
+| [bose_mount_calculations.py](bose_mount_calculations.py) | writes the calculations PDF |
+| [bose_mount_drawings.py](bose_mount_drawings.py) | redraws the fabrication sheets |
+| [ieee_style.py](ieee_style.py) | the plot and table style |
+| [bom.txt](bom.txt), [fea_results.txt](fea_results.txt) | masses from the Fusion model and the stress-study results |

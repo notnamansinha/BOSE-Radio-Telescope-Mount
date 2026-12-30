@@ -3,7 +3,8 @@ message: "If you use this design, please cite it as below."
 title: "BOSE: an open-source alt-azimuth mount for a hydrogen-line horn radio telescope"
 type: dataset
 authors:
-  - name: "BOSE Antenna Phase III team, Ahmedabad University"
+  - given-names: "Naman Kumar"
+    family-names: "Sinha"
 date-released: "2026-12-30"
 license:
   - CC-BY-SA-4.0
