@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+math/ieee/
+math/drawings/
+math/*.pdf
+math/calc_appendix.json
+cad/fusion_scripts/parts/
+cad/fusion_scripts/out/
+.DS_Store
+Thumbs.db

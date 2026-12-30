@@ -1,0 +1,307 @@
+{
+  "bom": [
+    {
+      "part": "P01 Leg",
+      "qty": 5,
+      "unit_mass_kg": 2.2426,
+      "size_mm": [
+        750.0,
+        50.0,
+        50.0
+      ],
+      "material": "MS square tube 50x50x2",
+      "qty_note": "72 deg apart",
+      "make": "cut 750 mm, double 36 deg point at the hub end"
+    },
+    {
+      "part": "P02 Hub plate",
+      "qty": 1,
+      "unit_mass_kg": 0.373,
+      "size_mm": [
+        110.0,
+        110.0,
+        5.0
+      ],
+      "material": "MS plate 5 mm",
+      "make": "disc 110 mm"
+    },
+    {
+      "part": "P03 Pillar",
+      "qty": 1,
+      "unit_mass_kg": 3.0827,
+      "size_mm": [
+        200.0,
+        50.0,
+        50.0
+      ],
+      "material": "MS round bar 50 mm",
+      "make": "cut 200 mm, face both ends"
+    },
+    {
+      "part": "P04 Turntable plate",
+      "qty": 1,
+      "unit_mass_kg": 3.3481,
+      "size_mm": [
+        330.0,
+        330.0,
+        5.0
+      ],
+      "material": "MS plate 5 mm",
+      "make": "disc 330 mm, 4 x 8.5 mm holes on 80 mm square"
+    },
+    {
+      "part": "P05 Lazy-susan bearing",
+      "qty": 1,
+      "unit_mass_kg": 0.8589,
+      "size_mm": [
+        120.0,
+        120.0,
+        12.0
+      ],
+      "material": "bought: steel turntable bearing, about 120 mm, rated about 100 kg",
+      "make": "bought"
+    },
+    {
+      "part": "P06 Fork beam",
+      "qty": 1,
+      "unit_mass_kg": 2.4327,
+      "size_mm": [
+        860.0,
+        50.0,
+        50.0
+      ],
+      "material": "MS square tube 50x50x2",
+      "make": "cut 860 mm long side, 45 deg both ends; 2 x 8.5 mm holes at +/-40 mm; 2 x 10.5 mm holes at +/-130 mm"
+    },
+    {
+      "part": "P07 Fork upright",
+      "qty": 2,
+      "unit_mass_kg": 2.2457,
+      "size_mm": [
+        770.0,
+        50.0,
+        50.0
+      ],
+      "material": "MS square tube 50x50x2",
+      "make": "cut 770 mm long side, 45 deg at the bottom, square at the top"
+    },
+    {
+      "part": "P08 Cap plate",
+      "qty": 2,
+      "unit_mass_kg": 0.2747,
+      "size_mm": [
+        100.0,
+        70.0,
+        5.0
+      ],
+      "material": "MS plate 5 mm",
+      "make": "100 x 70 mm"
+    },
+    {
+      "part": "P09 Sleeve",
+      "qty": 2,
+      "unit_mass_kg": 0.5919,
+      "size_mm": [
+        100.0,
+        53.0,
+        53.0
+      ],
+      "material": "MS pipe 53 OD x 5 wall",
+      "make": "cut 100 mm; 43 mm bore as supplied, clean out scale"
+    },
+    {
+      "part": "P10 Rubber bush",
+      "qty": 4,
+      "unit_mass_kg": 0.0278,
+      "size_mm": [
+        50.0,
+        43.0,
+        43.0
+      ],
+      "material": "bought: rubber bush 33 bore x 43 OD x 50 long",
+      "make": "bought"
+    },
+    {
+      "part": "P11 Axle",
+      "qty": 2,
+      "unit_mass_kg": 0.7578,
+      "size_mm": [
+        380.0,
+        33.7,
+        33.7
+      ],
+      "material": "MS pipe 1 inch NB, 33.7 OD x 2.6 wall",
+      "make": "cut 380 mm, true on the lathe, 1 inch BSP thread on the outer end"
+    },
+    {
+      "part": "P12 GI tee 1 inch",
+      "qty": 2,
+      "unit_mass_kg": 0.4054,
+      "size_mm": [
+        50.0,
+        50.0,
+        44.0
+      ],
+      "material": "bought: galvanised malleable tee, 1 inch",
+      "make": "bought"
+    },
+    {
+      "part": "P13 Handle stub",
+      "qty": 4,
+      "unit_mass_kg": 0.2507,
+      "size_mm": [
+        100.0,
+        33.7,
+        33.7
+      ],
+      "material": "GI pipe 1 inch",
+      "make": "cut 100 mm, welded onto the tee in-line port; one each side so the handle balances"
+    },
+    {
+      "part": "P14 Channel bracket",
+      "qty": 2,
+      "unit_mass_kg": 0.2077,
+      "size_mm": [
+        70.0,
+        70.0,
+        40.0
+      ],
+      "material": "MS channel 70 x 40 x 3",
+      "make": "cut 70 mm; taper both flanges to the horn side slope, 14.4 deg (40 mm deep at the throat end, 22 mm at the aperture end)"
+    },
+    {
+      "part": "P15 Wedge plate",
+      "qty": 2,
+      "unit_mass_kg": 0.6367,
+      "size_mm": [
+        295.6,
+        99.6,
+        40.0
+      ],
+      "material": "MS sheet 3 mm",
+      "make": "cut from drawing D12: flat pattern 303/255 x 95 mm, 22 mm ears bent up 46.8 deg, 4 x 8.5 mm holes drilled after bending; this STEP is a fit model"
+    },
+    {
+      "part": "P16 Lock screw M10x150",
+      "qty": 2,
+      "unit_mass_kg": 0.1051,
+      "size_mm": [
+        156.4,
+        19.6,
+        17.0
+      ],
+      "material": "bought: M10 x 150 hex bolt, grade 8.8",
+      "make": "bought; handle welded across the head"
+    },
+    {
+      "part": "P17 Lock handle",
+      "qty": 2,
+      "unit_mass_kg": 0.076,
+      "size_mm": [
+        110.0,
+        16.0,
+        16.0
+      ],
+      "material": "MS tube 16 OD x 2",
+      "make": "cut 110 mm, weld across the screw head"
+    },
+    {
+      "part": "P18 Rubber tip",
+      "qty": 2,
+      "unit_mass_kg": 0.0019,
+      "size_mm": [
+        18.0,
+        18.0,
+        8.0
+      ],
+      "material": "bought: rubber tip 18 mm",
+      "make": "bought; push onto the screw end"
+    },
+    {
+      "part": "P19 Weld nut M10",
+      "qty": 2,
+      "unit_mass_kg": 0.0108,
+      "size_mm": [
+        19.6,
+        17.0,
+        8.0
+      ],
+      "material": "bought: M10 hex nut",
+      "make": "weld on top of the fork beam over the 10.5 mm hole (drawing D05)"
+    },
+    {
+      "part": "P20 Bolt M8x25",
+      "qty": 12,
+      "unit_mass_kg": 0.016,
+      "size_mm": [
+        30.3,
+        15.0,
+        13.0
+      ],
+      "material": "bought: M8 hex bolt, grade 8.8, zinc plated",
+      "make": "bought"
+    },
+    {
+      "part": "P21 Bolt M8x65",
+      "qty": 2,
+      "unit_mass_kg": 0.0317,
+      "size_mm": [
+        70.3,
+        15.0,
+        13.0
+      ],
+      "material": "bought: M8 hex bolt, grade 8.8, zinc plated",
+      "make": "bought; M8 x 65: 3 + 50 + 1.6 + 6.8 + 1.25 = 62.65 mm needed"
+    },
+    {
+      "part": "P22 Nut M8",
+      "qty": 14,
+      "unit_mass_kg": 0.0049,
+      "size_mm": [
+        15.0,
+        13.0,
+        6.5
+      ],
+      "material": "bought: M8 hex nut",
+      "make": "bought"
+    },
+    {
+      "part": "P23 Washer M8",
+      "qty": 14,
+      "unit_mass_kg": 0.0018,
+      "size_mm": [
+        16.0,
+        16.0,
+        1.6
+      ],
+      "material": "bought: M8 flat washer, 16 OD",
+      "make": "bought"
+    },
+    {
+      "part": "R01 Horn (reference)",
+      "qty": 1,
+      "unit_mass_kg": 5.599,
+      "size_mm": [
+        881.8,
+        526.3,
+        433.5
+      ],
+      "material": "aluminium sheet 2 mm, per the horn drawings",
+      "make": "reference: modelled from the horn team's drawings"
+    }
+  ],
+  "horn_mass_kg": 5.599,
+  "horn_com_z_mm": 1035.0,
+  "horn_balance_fraction": 0.485,
+  "mount_mass_kg": 33.4,
+  "mount_com_z_mm": 398.6,
+  "whole_mass_kg": 39.0,
+  "heights_mm": {
+    "plate_top": 260.0,
+    "fork_bottom": 272.0,
+    "upright_top": 1042.0,
+    "axle": 1070.5,
+    "throat": 716.0
+  },
+  "log": []
+}

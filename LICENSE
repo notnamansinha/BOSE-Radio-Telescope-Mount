@@ -1,0 +1,41 @@
+BOSE Antenna Phase III: hydrogen-line radio telescope mount
+Ahmedabad University, Undergraduate Research Programme, 2026
+
+Code (bose_mount_math.py, bose_mount_simulations.py, bose_mount_calculations.py,
+bose_mount_drawings.py, ieee_style.py, BoseMountParts.py, BoseMountSimModel.py,
+BOSE-mount-sizing-calculator.csv)
+-----------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 BOSE Antenna Phase III team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Text, photos, drawings, CAD (STEP, F3D, PDF, DWG) and data (bom.txt, fea_results.txt)
+------------------------------------------------------------------------------------
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You may share and adapt this material for any purpose, including commercially,
+if you give appropriate credit and distribute your contributions under the same
+licence.
+
+Authors of the horn files: horn-bracket-wedge-plate.dwg, horn-bracket-channel-70x70.dwg
+and R01_Horn_reference.step: horn team (Hiya, Vasundhara and Naman). The horn drawing
+shown in step 2 is by Shreesh.

@@ -1,0 +1,35 @@
+BOSE mount sizing calculator (change the inputs in column B; the results update),,,
+"Formulas from the Instructables page, steps 2-6. Our values are filled in. Licence: MIT.",,,
+,,,
+Inputs,,,
+"Number of legs, n",5,,step 3
+"Leg reach from the centre, R",0.75,m,step 3
+Mount mass without the horn,33.4,kg,step 4 (Fusion)
+Mount centre-of-mass height,0.3986,m,step 4 (Fusion)
+Horn mass,7.5,kg,step 2
+Axle height (horn balanced on it),1.071,m,step 4
+"Mass of one axle side (axle, tee, stubs, bracket)",2.655,kg,step 6
+Aperture width a,0.497,m,step 2
+Aperture height b,0.398,m,step 2
+Frequency,1420.405751,MHz,step 2
+Pointing error to check,3,deg,step 2
+"Friction coefficient, rubber on steel",0.76,,step 6 [8]
+Friction radius (bush seat radius),0.0165,m,step 6
+Hold you want (balance offset),0.05,m,step 6
+Drag coefficient of the open aperture,1.3,,step 4 [12]
+Air density,1.2,kg/m3,step 4
+Lean angle you want before tipping,45,deg,step 3
+,,,
+Results,,,
+"Nearest tipping edge, d_min = R cos(pi/n)",=B6*COS(PI()/B5),m,Eq. (3)
+"Combined centre of mass height, z",=(B7*B8+B9*B10)/(B7+B9),m,Eq. (4)
+Lean before tipping = atan(d_min / z),=DEGREES(ATAN(B24/B25)),deg,Eq. (5)
+Sideways push at axle height to tip it,=(B7+B9)*9.81*B24/B10,N,Eq. (6)
+Wind on the aperture that tips it,=3.6*SQRT(2*B27/(B20*B19*B12*B13)),km/h,step 4
+Leg reach needed for the lean you want,=B25*TAN(RADIANS(B21))/COS(PI()/B5),m,step 3
+Wavelength,=299792458/(B14*1000000),m,step 2
+"Half-power beamwidth, mean of 67 lambda/a and 56 lambda/b",=(67*B30/B12+56*B30/B13)/2,deg,Eq. (1)
+Signal lost at the pointing error,=100*(1-EXP(-4*LN(2)*(B15/B31)^2)),%,Eq. (2)
+"Grip from the weight alone, mu W r",=B16*(B9+2*B11)*9.81*B17,N m,Eq. (8)
+Balance offset the weight alone holds,=1000*B33/(B9*9.81),mm,Eq. (8)
+"Grip needed for the hold you want, m g e",=B9*9.81*B18,N m,step 6

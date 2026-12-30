@@ -1,0 +1,25 @@
+﻿part,name,make_or_buy,qty,material,how,mass_each_kg,guide_step,drawing
+P01,Leg,make,5,MS square tube 50x50x2,"cut 750 mm, double 36 deg point at the hub end",2.2426,10,D01
+P02,Hub plate,make,1,MS plate 5 mm,disc 110 mm,0.373,11,D02
+P03,Pillar,make,1,MS round bar 50 mm,"cut 200 mm, face both ends",3.0827,11,D03
+P04,Turntable plate,make,1,MS plate 5 mm,"disc 330 mm, 4 x 8.5 mm holes on 80 mm square",3.3481,11,D04
+P05,Lazy-susan bearing,buy,1,"steel turntable bearing, about 120 mm, rated about 100 kg",bought,0.8589,12,
+P06,Fork beam,make,1,MS square tube 50x50x2,"cut 860 mm long side, 45 deg both ends; 2 x 8.5 mm holes at ±40 mm; 2 x 10.5 mm holes at ±130 mm",2.4327,12,D05
+P07,Fork upright,make,2,MS square tube 50x50x2,"cut 770 mm long side, 45 deg at the bottom, square at the top",2.2457,12,D06
+P08,Cap plate,make,2,MS plate 5 mm,100 x 70 mm,0.2747,12,D07
+P09,Sleeve,make,2,MS pipe 53 OD x 5 wall,"cut 100 mm; 43 mm bore as supplied, clean out scale",0.5919,12,D08
+P10,Rubber bush,buy,4,rubber bush 33 bore x 43 OD x 50 long,bought,0.0278,14,
+P11,Axle,make,2,"MS pipe 1 inch NB, 33.7 OD x 2.6 wall","cut 380 mm, true on the lathe, 1 inch BSP thread on the outer end",0.7578,14,D09
+P12,GI tee 1 inch,buy,2,"galvanised malleable tee, 1 inch",bought,0.4054,14,
+P13,Handle stub,make,4,GI pipe 1 inch,"cut 100 mm, welded onto the tee in-line port; one each side so the handle balances",0.2507,14,D10
+P14,Channel bracket,make,2,MS channel 70 x 40 x 3,"cut 70 mm; taper both flanges to the horn side slope, 14.4 deg (40 mm deep at the throat end, 22 mm at the aperture end)",0.2077,15,D11
+P15,Wedge plate,make,2,MS sheet 3 mm,"cut from drawing D12: flat pattern 303/255 x 95 mm, 22 mm ears bent up 46.8 deg, 4 x 8.5 mm holes drilled after bending; this STEP is a fit model",0.6367,15,D12
+P16,Lock screw M10x150,buy,2,"M10 x 150 hex bolt, grade 8.8",bought; handle welded across the head,0.1051,13,
+P17,Lock handle,make,2,MS tube 16 OD x 2,"cut 110 mm, weld across the screw head",0.076,13,D13
+P18,Rubber tip,buy,2,rubber tip 18 mm,bought; push onto the screw end,0.0019,13,
+P19,Weld nut M10,buy,2,M10 hex nut,weld on top of the fork beam over the 10.5 mm hole (drawing D05),0.0108,13,
+P20,Bolt M8x25,buy,12,"M8 hex bolt, grade 8.8, zinc plated",bought,0.016,17,
+P21,Bolt M8x65,buy,2,"M8 hex bolt, grade 8.8, zinc plated",bought; M8 x 65: 3 + 50 + 1.6 + 6.8 + 1.25 = 62.65 mm needed,0.0317,12,
+P22,Nut M8,buy,14,M8 hex nut,bought,0.0049,17,
+P23,Washer M8,buy,14,"M8 flat washer, 16 OD",bought,0.0018,17,
+,Washer M10 (one on each lock screw),buy,2,steel,bought,,13,

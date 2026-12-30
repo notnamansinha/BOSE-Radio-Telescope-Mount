@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "BOSE Antenna Phase III team",
+  "description": {
+    "": "Builds every part of the BOSE mount as its own component and exports STEP and STL per part"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

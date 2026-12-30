@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "BOSE Antenna Phase III team",
+  "description": {
+    "": "Analysis copy of the BOSE mount: base, lazy susan and fork only"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

@@ -1,0 +1,217 @@
+{
+  "mount_mass_kg": 33.4,
+  "mount_cg_m": 0.399,
+  "axle_m": 1.071,
+  "total_mass_kg": 40.9,
+  "total_cg_m": 0.522,
+  "margin_m": 0.607,
+  "tip_deg": 49.3,
+  "P_tip_N": 227,
+  "wind_kmh": [
+    133,
+    144
+  ],
+  "wind_ms": [
+    37.0,
+    40.0
+  ],
+  "lambda_mm": 211.1,
+  "hpbw": [
+    28.5,
+    29.7
+  ],
+  "loss3": 2.9,
+  "loss5": 7.9,
+  "f_sheet": 0.602,
+  "f_model": 0.485,
+  "m_model": 5.599,
+  "f_whole": [
+    0.489,
+    0.515
+  ],
+  "m_box": 0.68,
+  "m_bare": 4.92,
+  "f_bare": 0.574,
+  "e_finished_mm": [
+    16,
+    33
+  ],
+  "W_axle_N": 125.7,
+  "T_bush": [
+    1.58,
+    1.66
+  ],
+  "T_half": 0.79,
+  "T_brg": 0.0031,
+  "e_bush_mm": [
+    21.4,
+    22.5
+  ],
+  "e_half_mm": 10.7,
+  "e_brg_mm": 0.042,
+  "sigma_axle_MPa": 7.91,
+  "tau_hand_Nm": 15.0,
+  "e_hand_mm": 204,
+  "T_min_Nm": 3.68,
+  "e_grip_mm": 50,
+  "grip_kPa": [
+    14,
+    42
+  ],
+  "test_mass_kg": [
+    0.8,
+    2.25
+  ],
+  "test_torque_Nm": [
+    1.96,
+    5.52
+  ],
+  "T_push_8b_Nm": 6.7,
+  "bush_load_N": {
+    "F_side": 36.8,
+    "R_in": 97.5,
+    "R_out": 60.7,
+    "N": 316,
+    "N_over_W": 2.52
+  },
+  "T_8b_Nm": [
+    4.05,
+    4.26
+  ],
+  "T_8b_half_Nm": 2.03,
+  "e_8b_mm": [
+    53.9,
+    56.8
+  ],
+  "e_8b_half_mm": 27.0,
+  "e_measured_max_mm": 25,
+  "hold_factor": 1.5,
+  "pointing_error_deg": 1.9,
+  "pointing_loss_pct": 1.2,
+  "pointing_mc": {
+    "n": 180000,
+    "median_deg": 0.78,
+    "p95_deg": 1.9,
+    "p999_deg": 2.67,
+    "max_deg": 3.03,
+    "loss_p95_pct": 1.18,
+    "loss_max_pct": 2.97,
+    "all_at_limit_deg": 3.4,
+    "all_at_limit_loss_pct": 3.73,
+    "all_at_limit_alt_deg": 28.8,
+    "hpbw_deg": 29.09,
+    "rms_alone_deg": {
+      "compass reading": 0.874,
+      "lining the horn up with the floor line": 0.218,
+      "clinometer reading": 0.289,
+      "axle not square to the vertical axis": 0.189,
+      "horn not square to the axle": 0.289,
+      "vertical-axis tilt": 0.235
+    },
+    "tolerances_deg": {
+      "compass reading": 2.0,
+      "lining the horn up with the floor line": 0.5,
+      "clinometer reading": 0.5,
+      "axle not square to the vertical axis": 0.5,
+      "horn not square to the axle": 0.5,
+      "vertical-axis tilt": 0.88
+    },
+    "check_small_angle_max_diff_deg": 0.0
+  },
+  "bush_fe": {
+    "shore": [
+      60,
+      70
+    ],
+    "E_MPa": [
+      3.61,
+      5.52
+    ],
+    "limits": {
+      "sliding": {
+        "k_MPa_per_mm": [
+          0.98,
+          1.501
+        ],
+        "squeeze_mm_for_T_min": [
+          0.0289,
+          0.0189
+        ],
+        "squeeze_mm_for_T_max": [
+          0.0866,
+          0.0566
+        ]
+      },
+      "stuck": {
+        "k_MPa_per_mm": [
+          65.37,
+          89.618
+        ],
+        "squeeze_mm_for_T_min": [
+          0.0004,
+          0.0003
+        ],
+        "squeeze_mm_for_T_max": [
+          0.0013,
+          0.0009
+        ]
+      }
+    },
+    "check_long_bush": {
+      "fe_mid_kPa_per_10um": 12.03,
+      "closed_form": 12.03,
+      "error_pct": 0.0
+    },
+    "mesh": [
+      [
+        6,
+        777.922,
+        12.034
+      ],
+      [
+        12,
+        764.179,
+        12.034
+      ],
+      [
+        24,
+        760.43,
+        12.033
+      ]
+    ],
+    "stuck_K_sensitivity_pct": [
+      -7.9,
+      5.4
+    ],
+    "T_min_Nm": 3.68,
+    "T_max_Nm": 11.04
+  },
+  "error_for_3pct_deg": 3.0,
+  "R_for_45deg_m": 0.645,
+  "weld_M_Nm": 231,
+  "weld_MPa": 34,
+  "weld_sf": 4.3,
+  "upper_mass_kg": 14.4,
+  "on_bearing_N": 215,
+  "lock_F_N": 108,
+  "lock_torque_Nm": 0.6,
+  "lock_handle_push_N": 11,
+  "lock_hold_Nm": 21,
+  "axle_side_kg": 2.66,
+  "base_kg": 18.0,
+  "base_parts_kg": {
+    "legs": 11.2,
+    "pillar": 3.1,
+    "turntable plate": 3.3,
+    "hub plate": 0.4
+  },
+  "base_piece_kg": 19.0,
+  "fork_piece_kg": 14.4,
+  "R_friction_m": 0.0165,
+  "fea": {
+    "peak_vm_MPa": 7.745,
+    "min_sf": 26.73,
+    "max_disp_mm": 0.205,
+    "study": "BOSE mount 750 - stress study (Fusion Default Project): Fusion library Steel (yield 207 MPa), legs' underside fixed, 75 N down on each sleeve + gravity, automatic bonded contacts, cloud solve"
+  }
+}

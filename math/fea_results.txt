@@ -1,0 +1,2 @@
+{"peak_vm_MPa": 7.745, "min_sf": 26.73, "max_disp_mm": 0.205,
+ "study": "BOSE mount 750 - stress study (Fusion Default Project): Fusion library Steel (yield 207 MPa), legs' underside fixed, 75 N down on each sleeve + gravity, automatic bonded contacts, cloud solve"}

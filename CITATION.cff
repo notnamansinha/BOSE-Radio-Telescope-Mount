@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this design, please cite it as below."
+title: "BOSE: an open-source alt-azimuth mount for a hydrogen-line horn radio telescope"
+type: dataset
+authors:
+  - name: "BOSE Antenna Phase III team, Ahmedabad University"
+date-released: "2026-12-30"
+license:
+  - CC-BY-SA-4.0
+  - MIT
+repository-code: "https://github.com/notnamansinha/BOSE"
+url: "https://www.instructables.com/Why-Five-Legs-Math-That-Keeps-Our-Radio-Telescope-/"
