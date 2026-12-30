@@ -27,11 +27,11 @@ We wanted five things, checked in Table VIII ([step 11](../README.md#step-11)):
 **Full time-lapses** (press play)
 
 <table>
-<tr><td width="50%" valign="top">
+<tr><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/6266db2d-3d93-441a-93e9-c1036ba14634
 
-<sub>A walk round the old mount · <a href="../04_timelapse_videos/the-old-mount.mp4">file</a></sub></td><td width="50%"></td></tr>
+<sub>A walk round the old mount · <a href="../04_timelapse_videos/the-old-mount.mp4">file</a></sub></td><td width="33%"></td><td width="33%"></td></tr>
 </table>
 
 <a id="step-2"></a>
@@ -240,24 +240,24 @@ That was when we decided to TIG weld the real base, because we wanted it to be v
 **Full time-lapses** (press play)
 
 <table>
-<tr><td width="50%" valign="top">
+<tr><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/8debc9b5-5ae2-4034-aca6-7600e0e5d1d1
 
-<sub>Grinding the scale model, 1 · <a href="../04_timelapse_videos/scale-model-grinding-1.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Grinding the scale model, 1 · <a href="../04_timelapse_videos/scale-model-grinding-1.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/b15be8c8-b107-47ee-b308-0c028dceebe4
 
-<sub>Grinding the scale model, 2 · <a href="../04_timelapse_videos/scale-model-grinding-2.mp4">file</a></sub></td></tr>
-<tr><td width="50%" valign="top">
+<sub>Grinding the scale model, 2 · <a href="../04_timelapse_videos/scale-model-grinding-2.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/e1f4623e-9691-4a64-9a77-5b0f952b86d2
 
-<sub>Throwing the scale model, 1 (don't copy this) · <a href="../04_timelapse_videos/scale-model-throwing-1.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Throwing the scale model, 1 (don't copy this) · <a href="../04_timelapse_videos/scale-model-throwing-1.mp4">file</a></sub></td></tr>
+<tr><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/9e134bcc-7b32-40bc-96af-bf35aeba0940
 
-<sub>Throwing the scale model, 2 (don't copy this) · <a href="../04_timelapse_videos/scale-model-throwing-2.mp4">file</a></sub></td></tr>
+<sub>Throwing the scale model, 2 (don't copy this) · <a href="../04_timelapse_videos/scale-model-throwing-2.mp4">file</a></sub></td><td width="33%"></td><td width="33%"></td></tr>
 </table>
 
 <a id="running-the-numbers"></a>

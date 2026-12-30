@@ -161,29 +161,32 @@ Five legs meet at the hub 360°/5 = 72° apart, and each joint splits that angle
 
 https://github.com/user-attachments/assets/7041f2e4-0412-41be-8102-ccd96d0c996d
 
-<sub>Cutting on the cut-off saw · <a href="04_timelapse_videos/cutting-on-the-cut-off-saw.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Cutting on the cut-off saw · <a href="04_timelapse_videos/cutting-on-the-cut-off-saw.mp4">file</a></sub></td><td width="50%"></td></tr>
+</table>
+
+<table>
+<tr><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/a3bb2dc5-afd9-4327-9a8d-ab3516e7cf6f
 
-<sub>Buffing and grinding the tube before marking · <a href="04_timelapse_videos/buffing-the-tube-before-marking.mp4">file</a></sub></td></tr>
-<tr><td width="50%" valign="top">
+<sub>Buffing and grinding the tube before marking · <a href="04_timelapse_videos/buffing-the-tube-before-marking.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/8f0497bd-6d64-4835-8251-4b8e35c06852
 
-<sub>Grinding a leg end in the vice · <a href="04_timelapse_videos/grinding-a-leg-end-in-the-vice.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Grinding a leg end in the vice · <a href="04_timelapse_videos/grinding-a-leg-end-in-the-vice.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/5b82d5a8-0f56-4115-bac3-1025190a07d2
 
 <sub>Grinding at the bench, 1 · <a href="04_timelapse_videos/grinding-at-the-bench-1.mp4">file</a></sub></td></tr>
-<tr><td width="50%" valign="top">
+<tr><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/b94d6248-6d8f-4c20-8a34-44e6cc9eae08
 
-<sub>Grinding at the bench, 2 · <a href="04_timelapse_videos/grinding-at-the-bench-2.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Grinding at the bench, 2 · <a href="04_timelapse_videos/grinding-at-the-bench-2.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/3625e055-0e56-4019-b0b9-ac83d444f617
 
-<sub>Grinding at the bench, 3 · <a href="04_timelapse_videos/grinding-at-the-bench-3.mp4">file</a></sub></td></tr>
+<sub>Grinding at the bench, 3 · <a href="04_timelapse_videos/grinding-at-the-bench-3.mp4">file</a></sub></td><td width="33%"></td></tr>
 </table>
 
 
@@ -222,23 +225,25 @@ https://github.com/user-attachments/assets/6b06e43e-57af-48b3-b7a7-ae29c9b0dd84
 
 <sub>Welding at the hub · <a href="04_timelapse_videos/welding-the-base.mp4">file</a></sub></td><td width="50%" valign="top">
 
-https://github.com/user-attachments/assets/e65fadc9-fd07-4f0f-ad0d-364d231dd68c
-
-<sub>Welding a joint, 1 · <a href="04_timelapse_videos/welding-a-joint-1.mp4">file</a></sub></td></tr>
-<tr><td width="50%" valign="top">
-
-https://github.com/user-attachments/assets/29b602bf-9d8d-4208-83b7-1706939c7da4
-
-<sub>Welding a joint, 2 · <a href="04_timelapse_videos/welding-a-joint-2.mp4">file</a></sub></td><td width="50%" valign="top">
-
 https://github.com/user-attachments/assets/bce568bf-ffbc-4ac5-8779-8019c7ddda00
 
 <sub>Working on the base · <a href="04_timelapse_videos/working-on-the-base.mp4">file</a></sub></td></tr>
-<tr><td width="50%" valign="top">
+</table>
+
+<table>
+<tr><td width="33%" valign="top">
+
+https://github.com/user-attachments/assets/e65fadc9-fd07-4f0f-ad0d-364d231dd68c
+
+<sub>Welding a joint, 1 · <a href="04_timelapse_videos/welding-a-joint-1.mp4">file</a></sub></td><td width="33%" valign="top">
+
+https://github.com/user-attachments/assets/29b602bf-9d8d-4208-83b7-1706939c7da4
+
+<sub>Welding a joint, 2 · <a href="04_timelapse_videos/welding-a-joint-2.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/0b928965-7875-454c-94db-f87a06853e41
 
-<sub>The welded base up close · <a href="04_timelapse_videos/the-welded-base-up-close.mp4">file</a></sub></td><td width="50%"></td></tr>
+<sub>The welded base up close · <a href="04_timelapse_videos/the-welded-base-up-close.mp4">file</a></sub></td></tr>
 </table>
 
 
@@ -280,16 +285,19 @@ The fork is a U: an 860 mm beam and two 770 mm uprights with 45° mitres, 760 mm
 
 https://github.com/user-attachments/assets/34ab4309-94e2-4553-95f7-8334414ba861
 
-<sub>Checking the sleeves with a long pipe · <a href="04_timelapse_videos/checking-the-sleeves-with-a-pipe.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Checking the sleeves with a long pipe · <a href="04_timelapse_videos/checking-the-sleeves-with-a-pipe.mp4">file</a></sub></td><td width="50%"></td></tr>
+</table>
+
+<table>
+<tr><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/c100b3c0-802a-46d0-9a44-cb2901366e76
 
-<sub>Drilling a clamped plate · <a href="04_timelapse_videos/drilling-a-clamped-plate.mp4">file</a></sub></td></tr>
-<tr><td width="50%" valign="top">
+<sub>Drilling a clamped plate · <a href="04_timelapse_videos/drilling-a-clamped-plate.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/fd298459-3066-4959-a788-9fa8c4ef2337
 
-<sub>Drilling on the pillar drill · <a href="04_timelapse_videos/drilling-on-the-pillar-drill.mp4">file</a></sub></td><td width="50%" valign="top">
+<sub>Drilling on the pillar drill · <a href="04_timelapse_videos/drilling-on-the-pillar-drill.mp4">file</a></sub></td><td width="33%" valign="top">
 
 https://github.com/user-attachments/assets/b1ed6acf-6346-459d-9608-da3c90bbd9e7
 
