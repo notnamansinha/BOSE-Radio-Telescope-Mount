@@ -154,11 +154,36 @@ Five legs meet at the hub 360°/5 = 72° apart, and each joint splits that angle
 
 **Files for this step:** [P01_Leg.step](02_cad/parts_step/P01_Leg.step)
 
-**Full time-lapses** (click to play)
+**Full time-lapses** (press play)
 
 <table>
-<tr><td width="25%" valign="top"><a href="04_timelapse_videos/cutting-on-the-cut-off-saw.mp4"><img src="04_timelapse_videos/posters/cutting-on-the-cut-off-saw.jpg" alt="Cutting on the cut-off saw"></a><br><sub>▶ Cutting on the cut-off saw (17 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/buffing-the-tube-before-marking.mp4"><img src="04_timelapse_videos/posters/buffing-the-tube-before-marking.jpg" alt="Buffing and grinding the tube before marking"></a><br><sub>▶ Buffing and grinding the tube before marking (23 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/grinding-a-leg-end-in-the-vice.mp4"><img src="04_timelapse_videos/posters/grinding-a-leg-end-in-the-vice.jpg" alt="Grinding a leg end in the vice"></a><br><sub>▶ Grinding a leg end in the vice (59 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/grinding-at-the-bench-1.mp4"><img src="04_timelapse_videos/posters/grinding-at-the-bench-1.jpg" alt="Grinding at the bench, 1"></a><br><sub>▶ Grinding at the bench, 1 (9 s)</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="04_timelapse_videos/grinding-at-the-bench-2.mp4"><img src="04_timelapse_videos/posters/grinding-at-the-bench-2.jpg" alt="Grinding at the bench, 2"></a><br><sub>▶ Grinding at the bench, 2 (18 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/grinding-at-the-bench-3.mp4"><img src="04_timelapse_videos/posters/grinding-at-the-bench-3.jpg" alt="Grinding at the bench, 3"></a><br><sub>▶ Grinding at the bench, 3 (20 s)</sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/7041f2e4-0412-41be-8102-ccd96d0c996d
+
+<sub>Cutting on the cut-off saw · <a href="04_timelapse_videos/cutting-on-the-cut-off-saw.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/a3bb2dc5-afd9-4327-9a8d-ab3516e7cf6f
+
+<sub>Buffing and grinding the tube before marking · <a href="04_timelapse_videos/buffing-the-tube-before-marking.mp4">file</a></sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/8f0497bd-6d64-4835-8251-4b8e35c06852
+
+<sub>Grinding a leg end in the vice · <a href="04_timelapse_videos/grinding-a-leg-end-in-the-vice.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/5b82d5a8-0f56-4115-bac3-1025190a07d2
+
+<sub>Grinding at the bench, 1 · <a href="04_timelapse_videos/grinding-at-the-bench-1.mp4">file</a></sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/b94d6248-6d8f-4c20-8a34-44e6cc9eae08
+
+<sub>Grinding at the bench, 2 · <a href="04_timelapse_videos/grinding-at-the-bench-2.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/3625e055-0e56-4019-b0b9-ac83d444f617
+
+<sub>Grinding at the bench, 3 · <a href="04_timelapse_videos/grinding-at-the-bench-3.mp4">file</a></sub></td></tr>
 </table>
 
 
@@ -188,11 +213,32 @@ The two pillar welds carry the whole tipping load. At the 227 N push of [How Far
 
 **Files for this step:** [P02_Hub_plate.step](02_cad/parts_step/P02_Hub_plate.step) · [P03_Pillar.step](02_cad/parts_step/P03_Pillar.step) · [P04_Turntable_plate.step](02_cad/parts_step/P04_Turntable_plate.step)
 
-**Full time-lapses** (click to play)
+**Full time-lapses** (press play)
 
 <table>
-<tr><td width="25%" valign="top"><a href="04_timelapse_videos/welding-the-base.mp4"><img src="04_timelapse_videos/posters/welding-the-base.jpg" alt="Welding at the hub"></a><br><sub>▶ Welding at the hub (42 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/welding-a-joint-1.mp4"><img src="04_timelapse_videos/posters/welding-a-joint-1.jpg" alt="Welding a joint, 1"></a><br><sub>▶ Welding a joint, 1 (5 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/welding-a-joint-2.mp4"><img src="04_timelapse_videos/posters/welding-a-joint-2.jpg" alt="Welding a joint, 2"></a><br><sub>▶ Welding a joint, 2 (4 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/working-on-the-base.mp4"><img src="04_timelapse_videos/posters/working-on-the-base.jpg" alt="Working on the base"></a><br><sub>▶ Working on the base (29 s)</sub></td></tr>
-<tr><td width="25%" valign="top"><a href="04_timelapse_videos/the-welded-base-up-close.mp4"><img src="04_timelapse_videos/posters/the-welded-base-up-close.jpg" alt="The welded base up close"></a><br><sub>▶ The welded base up close (4 s)</sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/6b06e43e-57af-48b3-b7a7-ae29c9b0dd84
+
+<sub>Welding at the hub · <a href="04_timelapse_videos/welding-the-base.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/e65fadc9-fd07-4f0f-ad0d-364d231dd68c
+
+<sub>Welding a joint, 1 · <a href="04_timelapse_videos/welding-a-joint-1.mp4">file</a></sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/29b602bf-9d8d-4208-83b7-1706939c7da4
+
+<sub>Welding a joint, 2 · <a href="04_timelapse_videos/welding-a-joint-2.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/bce568bf-ffbc-4ac5-8779-8019c7ddda00
+
+<sub>Working on the base · <a href="04_timelapse_videos/working-on-the-base.mp4">file</a></sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/0b928965-7875-454c-94db-f87a06853e41
+
+<sub>The welded base up close · <a href="04_timelapse_videos/the-welded-base-up-close.mp4">file</a></sub></td><td width="50%"></td></tr>
 </table>
 
 
@@ -227,10 +273,27 @@ The fork is a U: an 860 mm beam and two 770 mm uprights with 45° mitres, 760 mm
 
 **Files for this step:** [P05_Lazy-susan_bearing.step](02_cad/parts_step/P05_Lazy-susan_bearing.step) · [P06_Fork_beam.step](02_cad/parts_step/P06_Fork_beam.step) · [P07_Fork_upright.step](02_cad/parts_step/P07_Fork_upright.step) · [P08_Cap_plate.step](02_cad/parts_step/P08_Cap_plate.step) · [P09_Sleeve.step](02_cad/parts_step/P09_Sleeve.step)
 
-**Full time-lapses** (click to play)
+**Full time-lapses** (press play)
 
 <table>
-<tr><td width="25%" valign="top"><a href="04_timelapse_videos/checking-the-sleeves-with-a-pipe.mp4"><img src="04_timelapse_videos/posters/checking-the-sleeves-with-a-pipe.jpg" alt="Checking the sleeves with a long pipe"></a><br><sub>▶ Checking the sleeves with a long pipe (39 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/drilling-a-clamped-plate.mp4"><img src="04_timelapse_videos/posters/drilling-a-clamped-plate.jpg" alt="Drilling a clamped plate"></a><br><sub>▶ Drilling a clamped plate (27 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/drilling-on-the-pillar-drill.mp4"><img src="04_timelapse_videos/posters/drilling-on-the-pillar-drill.jpg" alt="Drilling on the pillar drill"></a><br><sub>▶ Drilling on the pillar drill (38 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/turning-the-lazy-susan-bearing.mp4"><img src="04_timelapse_videos/posters/turning-the-lazy-susan-bearing.jpg" alt="Turning the lazy-susan bearing"></a><br><sub>▶ Turning the lazy-susan bearing (6 s)</sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/34ab4309-94e2-4553-95f7-8334414ba861
+
+<sub>Checking the sleeves with a long pipe · <a href="04_timelapse_videos/checking-the-sleeves-with-a-pipe.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/c100b3c0-802a-46d0-9a44-cb2901366e76
+
+<sub>Drilling a clamped plate · <a href="04_timelapse_videos/drilling-a-clamped-plate.mp4">file</a></sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/fd298459-3066-4959-a788-9fa8c4ef2337
+
+<sub>Drilling on the pillar drill · <a href="04_timelapse_videos/drilling-on-the-pillar-drill.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/b1ed6acf-6346-459d-9608-da3c90bbd9e7
+
+<sub>Turning the lazy-susan bearing · <a href="04_timelapse_videos/turning-the-lazy-susan-bearing.mp4">file</a></sub></td></tr>
 </table>
 
 
@@ -333,10 +396,18 @@ Buff with a flap disc and prime the same day. We didn't. We would get the base d
 
 Take the fork and bearing off before you buff. Mask the sleeve bores, bush seats, bearing seats and threads before you prime.
 
-**Full time-lapses** (click to play)
+**Full time-lapses** (press play)
 
 <table>
-<tr><td width="25%" valign="top"><a href="04_timelapse_videos/priming-1.mp4"><img src="04_timelapse_videos/posters/priming-1.jpg" alt="Priming, 1"></a><br><sub>▶ Priming, 1 (31 s)</sub></td><td width="25%" valign="top"><a href="04_timelapse_videos/priming-2.mp4"><img src="04_timelapse_videos/posters/priming-2.jpg" alt="Priming, 2"></a><br><sub>▶ Priming, 2 (20 s)</sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/1f07ef5d-14ff-415b-803e-094bb7a91c1f
+
+<sub>Priming, 1 · <a href="04_timelapse_videos/priming-1.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/8e70404a-6f26-41c3-b80f-62c295e9fece
+
+<sub>Priming, 2 · <a href="04_timelapse_videos/priming-2.mp4">file</a></sub></td></tr>
 </table>
 
 

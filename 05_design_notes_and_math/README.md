@@ -24,10 +24,14 @@ We wanted five things, checked in Table VIII ([step 11](../README.md#step-11)):
 4. It comes apart for transport.
 5. It costs as little as possible, using scrap steel where we can.
 
-**Full time-lapses** (click to play)
+**Full time-lapses** (press play)
 
 <table>
-<tr><td width="25%" valign="top"><a href="../04_timelapse_videos/the-old-mount.mp4"><img src="../04_timelapse_videos/posters/the-old-mount.jpg" alt="A walk round the old mount"></a><br><sub>▶ A walk round the old mount (55 s)</sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/6266db2d-3d93-441a-93e9-c1036ba14634
+
+<sub>A walk round the old mount · <a href="../04_timelapse_videos/the-old-mount.mp4">file</a></sub></td><td width="50%"></td></tr>
 </table>
 
 <a id="step-2"></a>
@@ -233,10 +237,27 @@ Before cutting the real legs we arc-welded a small five-leg star from scrap stri
 
 That was when we decided to TIG weld the real base, because we wanted it to be very strong. None of us were professionals. Param was the only one who knew TIG, and we learned from him.
 
-**Full time-lapses** (click to play)
+**Full time-lapses** (press play)
 
 <table>
-<tr><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-grinding-1.mp4"><img src="../04_timelapse_videos/posters/scale-model-grinding-1.jpg" alt="Grinding the scale model, 1"></a><br><sub>▶ Grinding the scale model, 1 (19 s)</sub></td><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-grinding-2.mp4"><img src="../04_timelapse_videos/posters/scale-model-grinding-2.jpg" alt="Grinding the scale model, 2"></a><br><sub>▶ Grinding the scale model, 2 (27 s)</sub></td><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-throwing-1.mp4"><img src="../04_timelapse_videos/posters/scale-model-throwing-1.jpg" alt="Throwing the scale model, 1 (don't copy this)"></a><br><sub>▶ Throwing the scale model, 1 (don't copy this) (7 s)</sub></td><td width="25%" valign="top"><a href="../04_timelapse_videos/scale-model-throwing-2.mp4"><img src="../04_timelapse_videos/posters/scale-model-throwing-2.jpg" alt="Throwing the scale model, 2 (don't copy this)"></a><br><sub>▶ Throwing the scale model, 2 (don't copy this) (9 s)</sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/8debc9b5-5ae2-4034-aca6-7600e0e5d1d1
+
+<sub>Grinding the scale model, 1 · <a href="../04_timelapse_videos/scale-model-grinding-1.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/b15be8c8-b107-47ee-b308-0c028dceebe4
+
+<sub>Grinding the scale model, 2 · <a href="../04_timelapse_videos/scale-model-grinding-2.mp4">file</a></sub></td></tr>
+<tr><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/e1f4623e-9691-4a64-9a77-5b0f952b86d2
+
+<sub>Throwing the scale model, 1 (don't copy this) · <a href="../04_timelapse_videos/scale-model-throwing-1.mp4">file</a></sub></td><td width="50%" valign="top">
+
+https://github.com/user-attachments/assets/9e134bcc-7b32-40bc-96af-bf35aeba0940
+
+<sub>Throwing the scale model, 2 (don't copy this) · <a href="../04_timelapse_videos/scale-model-throwing-2.mp4">file</a></sub></td></tr>
 </table>
 
 <a id="running-the-numbers"></a>
