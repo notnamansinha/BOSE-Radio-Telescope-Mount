@@ -553,7 +553,7 @@ Web sources accessed 28 Dec. 2026 unless a date is given.
 ## Credits
 
 This was Phase III of the BOSE Antenna project, an Undergraduate Research Programme at Ahmedabad University.
-- Mount: Naman, Uday and Muhammed. Naman (mount) also worked out the leg-count study in [Why five legs?](05_design_notes_and_math/README.md#step-3).
+- Mount: Naman, Krish, Uday and Muhammed. Naman (mount) also worked out the leg-count study in [Why five legs?](05_design_notes_and_math/README.md#step-3).
 - Horn and brackets: Hiya, Vasundhara and Naman (horn).
 - Supervisors: Prof. Samyaday and Prof. Keyur.
 - Workshop: Lakshman sir, and Param, who taught us TIG.
