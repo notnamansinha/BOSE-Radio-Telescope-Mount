@@ -564,4 +564,4 @@ This was Phase III of the BOSE Antenna project, an Undergraduate Research Progra
 
 Text, photos, videos, drawings and CAD are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and code is MIT: build it, change it, share it and sell it, as long as you give credit and share your version of the design under the same licence. See [LICENSE](LICENSE).
 
-**Stuck, or built one?** Open an [issue](https://github.com/notnamansinha/BOSE/issues). [CONTRIBUTING.md](CONTRIBUTING.md) says what helps most.
+**Stuck, or built one?** Open an [issue](https://github.com/notnamansinha/BOSE-Radio-Telescope-Mount/issues). [CONTRIBUTING.md](CONTRIBUTING.md) says what helps most.
